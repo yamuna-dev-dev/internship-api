@@ -1,0 +1,294 @@
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0b12;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #12121d;
+    border-bottom: 1px solid #29213e;
+}
+
+.navbar h2 {
+    font-size: 25px;
+}
+
+.navbar h2 span {
+    color: #d946ef;
+}
+
+.navbar p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+/* Main Container */
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 75px 15px 55px;
+}
+
+.tag {
+    color: #e879f9;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, #a855f7, #ec4899);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.hero > p:last-child {
+    color: #aaa;
+    line-height: 1.6;
+}
+
+/* Search and Filter */
+.controls {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+}
+
+.controls input,
+.controls select {
+    flex: 1;
+    min-width: 180px;
+}
+
+input,
+select {
+    padding: 14px;
+    background: #181824;
+    color: white;
+    border: 1px solid #38304d;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #c084fc;
+}
+
+/* Buttons */
+button {
+    padding: 13px 20px;
+    background: linear-gradient(90deg, #9333ea, #db2777);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+/* Internship Cards */
+.internship-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: #151521;
+    border: 1px solid #302442;
+    border-radius: 13px;
+    padding: 23px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #b44be9;
+    box-shadow: 0 8px 25px #a855f722;
+}
+
+.card h3 {
+    color: #e9b8ff;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #b8b5c5;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.card .company {
+    color: #ec4899;
+    font-weight: bold;
+}
+
+.card-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.card-actions button {
+    flex: 1;
+    padding: 10px;
+}
+
+.delete-btn {
+    background: #a52a4a;
+}
+
+/* Pagination */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 45px 0;
+}
+
+#pageInfo {
+    color: #d8b4fe;
+}
+
+/* Modal */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: #000000c9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    z-index: 10;
+}
+
+.modal.hidden {
+    display: none;
+}
+
+.modal-content {
+    position: relative;
+    background: #191827;
+    padding: 30px;
+    width: 100%;
+    max-width: 450px;
+    border: 1px solid #a855f7;
+    border-radius: 15px;
+}
+
+.modal-content h2 {
+    margin-bottom: 20px;
+    color: #e9b8ff;
+}
+
+/* Internship Form */
+#internshipForm {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+#internshipForm input,
+#internshipForm select {
+    width: 100%;
+}
+
+/* Close Button */
+.close-btn {
+    position: absolute;
+    right: 15px;
+    top: 12px;
+    padding: 5px 12px;
+    font-size: 23px;
+    background: transparent;
+}
+
+/* Mobile Responsive */
+@media (max-width: 850px) {
+    .internship-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+
+/* Small Mobile Screens */
+@media (max-width: 550px) {
+    .internship-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .hero {
+        padding-top: 50px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .controls {
+        flex-direction: column;
+    }
+
+    .controls input,
+    .controls select,
+    .controls button {
+        width: 100%;
+    }
+
+    .modal-content {
+        padding: 22px;
+    }
+
+    .pagination {
+        gap: 12px;
+    }
+}

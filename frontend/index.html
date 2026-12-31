@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>Internship<span>Hub.</span></h2>
+        <p>Find your next opportunity</p>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <p class="tag">YOUR CAREER STARTS HERE</p>
+            <h1>Discover Your <span>Dream Internship</span></h1>
+            <p>Explore opportunities, develop skills and build your future.</p>
+        </section>
+
+        <section class="controls">
+            <input type="text" id="searchInput"
+                placeholder="Search company or role...">
+
+            <select id="domainFilter">
+                <option value="">All Domains</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Python">Python</option>
+                <option value="AI">AI</option>
+                <option value="Marketing">Marketing</option>
+            </select>
+
+            <button id="addBtn">+ Add Internship</button>
+        </section>
+
+        <section id="internshipList" class="internship-grid">
+            <p>Loading internships...</p>
+        </section>
+
+        <div class="pagination">
+            <button id="prevBtn">Previous</button>
+            <span id="pageInfo">Page 1</span>
+            <button id="nextBtn">Next</button>
+        </div>
+
+    </main>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <button id="closeBtn" class="close-btn">×</button>
+            <h2 id="formTitle">Add Internship</h2>
+
+            <form id="internshipForm">
+                <input type="text" id="company" placeholder="Company Name" required>
+                <input type="text" id="role" placeholder="Internship Role" required>
+                <input type="text" id="domain" placeholder="Domain" required>
+                <input type="text" id="duration" placeholder="Duration" required>
+                <select id="mode" required>
+                    <option value="">Select Mode</option>
+                    <option>Remote</option>
+                    <option>Offline</option>
+                    <option>Hybrid</option>
+                </select>
+                <input type="text" id="location" placeholder="Location" required>
+
+                <button type="submit" id="saveBtn">Save Internship</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
