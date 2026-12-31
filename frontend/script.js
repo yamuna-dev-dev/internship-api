@@ -1,6 +1,5 @@
 
-const API_URL = "https://internship-api-a2ao.onrender.com";
-
+const API_URL = "https://internship-api-a2ao.onrender.com/api/internships";
 let currentPage = 1;
 let totalPages = 1;
 let editingId = null;
