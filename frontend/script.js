@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/internships";
+const API_URL = "https://internship-api-a2ao.onrender.com";
 
 let currentPage = 1;
 let totalPages = 1;
